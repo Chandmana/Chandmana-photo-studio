@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chandmana Photo Studio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", sans-serif;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+
+    header {
+      background-color: #000;
+      color: white;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header img {
+      height: 50px;
+    }
+
+    nav a {
+      color: white;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .hero {
+      position: relative;
+      background-image: url('logo.jpg'); /* энд логогоо logo.jpg гэж хадгална */
+      background-size: contain;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-color: #1a1a1a;
+      color: white;
+      text-align: center;
+      padding: 180px 20px;
+    }
+
+    .hero-overlay {
+      background-color: rgba(0, 0, 0, 0.6);
+      padding: 60px 20px;
+      border-radius: 12px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .hero h1 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    .btn {
+      background-color: #ff4747;
+      color: white;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .services p {
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    input, select {
+      padding: 12px;
+      font-size: 16px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #000;
+      color: white;
+      font-size: 14px;
+    }
+
+    ul {
+      text-align: left;
+      max-width: 700px;
+      margin: auto;
+      font-size: 16px;
+      line-height: 1.8;
+      padding-left: 0;
+    }
+
+    ul li {
+      margin-bottom: 10px;
+      list-style: none;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="logo.jpg" alt="Chandmana Photo Studio Logo" />
+    <nav>
+      <a href="#services">Үйлчилгээ</a>
+      <a href="#booking">Захиалга</a>
+      <a href="#contact">Холбоо барих</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div class="hero-overlay">
+      <h1>📸 Chandmana Photo Studio</h1>
+      <p style="font-size: 20px; font-weight: 500;">Өөрийнхөө гайхамшгийг өөрөө зур!</p>
+      
+      <p style="max-width: 700px; margin: 20px auto;">
+        Chandmana Photo Studio нь Сүхбаатар аймгийн Баруун-Урт хотод байрлах, мэргэжлийн гэрэлтүүлэг, тохилог орчин бүхий өөрөө зураг авдаг (self-photo) үйлчилгээтэй студи юм.
+      </p>
+
+      <ul>
+        <li><strong>📷 Өөрөө зураг авах боломжтой –</strong> Та хүссэн үедээ, хүссэн байрлалаараа зураг авч, өөрийн хэв маягийг бүтээнэ.</li>
+        <li><strong>💡 Мэргэжлийн гэрэлтүүлэг, дэвсгэрүүд –</strong> Студид зориулсан тусгай гэрэлтүүлэг, дэвсгэр болон гоёл чимэглэлүүдтэй.</li>
+        <li><strong>👗 Хувцас солих өрөө, толь –</strong> Фото сессийн өмнө засах, хувцсаа солих боломжтой тав тухтай орчин.</li>
+        <li><strong>📸 Өндөр нягтаршилтай камер, таймер удирдлага –</strong> Камераа таймер эсвэл удирдлагаар ажиллуулан өөрөө зургаа авна.</li>
+        <li><strong>👨‍👩‍👧‍👦 Хүүхэд, хос, найз нөхөд, гэр бүлийн зураг авалт –</strong> Бүх насныханд зориулсан орчин.</li>
+      </ul>
+
+      <a href="#booking"><button class="btn">Цаг захиалах</button></a>
+    </div>
+  </div>
+
+  <section id="services" class="services">
+    <h2>📸 Үйлчилгээ</h2>
+    <p>1 цагийн зураг авалт – 50,000₮</p>
+    <p>30 минутын зураг авалт – 30,000₮</p>
+    <p>Ажлын цаг: Өглөө 09:00 – Орой 22:00</p>
+    <p>Байршил: Сүхбаатар, Баруун-Урт</p>
+  </section>
+
+  <section id="booking">
+    <h2>🕒 Цаг захиалах</h2>
+    <form>
+      <input type="text" placeholder="Нэр" required />
+      <input type="tel" placeholder="Утасны дугаар" required />
+      <input type="date" required />
+      <input type="time" required />
+      <select required>
+        <option value="">-- Зураг авалтын үргэлжлэх хугацаа --</option>
+        <option value="30min">30 минут</option>
+        <option value="1hr">1 цаг</option>
+      </select>
+      <button type="submit" class="btn">Илгээх</button>
+    </form>
+  </section>
+
+  <section id="contact">
+    <h2>📍 Холбоо барих</h2>
+    <p>Утас: <strong>99665793</strong></p>
+    <p>Facebook: <a href="https://www.facebook.com/profile.php?id=61578806647650" target="_blank">Манай хуудас</a></p>
+    <p>Байршил: Сүхбаатар аймаг, Баруун-Урт</p>
+  </section>
+
+  <footer>
+    © 2025 Chandmana Photo Studio – Бүх эрх хуулиар хамгаалагдсан
+  </footer>
+
+</body>
+</html>
